@@ -181,10 +181,33 @@ http://187.245.231.226:8000/play/a0pt/index.m3u8
 
 #EXTINF:-1 group-title="Mexico", fox one 
 http://209.87.175.160:5001/play/a0mc/index.m3u8?hls
-#EXTINF:-1 group-title="Argentina", Italian Grand Prix 2026 | Qualy | Disney Plus (TEMP)
-https://s2.envivoslatam99.sbs/disney16/tracks-v1a1/mono.m3u8?ip=177.239.36.226&token=db100514cd84162d8cddb80d565badb51bdb9569-56-1788661753-1788607753
-#EXTINF:-1 group-title="Spain", Italian Grand Prix 2026 | Qualy | DAZN F1 (TEMP)
-https://s1.envivoslatam99.sbs/daznf1/tracks-v1a1/mono.m3u8?ip=177.239.36.226&token=7e55964863f7d8883cfed3aa4760231ff0750c43-91-1788661966-1788607966
+
+/* 1 December 2026 */
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 
+http://45.186.106.194:9999/play/a04o/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN  4 HD 
+http://45.186.106.194:9999/play/a02d/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 2 
+http://45.186.106.194:9999/play/a04p/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 2 HD 
+http://45.186.106.194:9999/play/a05w/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 3 
+http://45.186.106.194:9999/play/a03o/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 3 HD 
+http://45.186.106.194:9999/play/a05x/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 4 
+http://45.186.106.194:9999/play/a03p/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 5 
+http://45.186.106.194:9999/play/a05f/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 5  HD 
+http://45.186.106.194:9999/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 6 
+http://45.186.106.194:9999/play/a020/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN 6 HD 
+http://45.186.106.194:9999/play/a05y/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Guatemala", ESPN HD 
+http://45.186.106.194:9999/play/a05v/index.m3u8
+/* 1 December 2026 */
 
 #EXTINF:-1 tvg-id="" group-title="Guatemala", Univision HD 
 http://190.61.101.11:7050/play/a05k/index.m3u8?hls
