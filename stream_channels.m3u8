@@ -44,8 +44,8 @@ http://181.78.79.131:8000/play/a0s8
 http://181.78.79.131:8000/play/a0r2
 
 /* Temporal channels */
-#EXTINF:-1 tvg-id="" group-title="Mexico",  FOX ONE
-https://93.domhsd.com/foxone2/mono.m3u8?token=ba768a16d53183f9e11feff7455eca317fa3dfc0-ac-1796423871-1796405871
+#EXTINF:-1 tvg-id="" group-title="Mexico",  FOX Deportes
+https://am91cm5leq.fubo18.com/foxdeportes/mono.m3u8?token=f9f081a90213f5d3064c5dce2e0518db642dfcc2-5a-1796424247-1796406247
 
 #EXTINF:-1 tvg-id="" group-title="Colombia", ESPN 1 
 http://181.78.8.199:8000/play/a0b1/index.m3u8
