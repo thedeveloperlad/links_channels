@@ -42,6 +42,10 @@ http://181.78.79.131:8000/play/a0s3
 http://181.78.79.131:8000/play/a0s8
 #EXTINF:-1 tvg-id="" group-title="Colombia", Espn Premium 
 http://181.78.79.131:8000/play/a0r2
+#EXTINF:-1 tvg-id="" group-title="Colombia", Win 
+http://179.1.139.53:18000/play/a0c5
+#EXTINF:-1 tvg-id="" group-title="Colombia", Win Sports+ HD 
+http://179.1.139.53:18000/play/a0bq
 
 /* Temporal channels */
 #EXTINF:-1 tvg-id="" group-title="Mexico",  FOX Deportes
