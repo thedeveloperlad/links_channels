@@ -48,10 +48,12 @@ http://179.1.139.53:18000/play/a0c5
 http://179.1.139.53:18000/play/a0bq
 
 /* Temporal channels */
-#EXTINF:-1 tvg-id="" group-title="Temporary",  FOX Deportes
-https://am91cm5leq.fubo18.com/foxdeportes/mono.m3u8?token=f9f081a90213f5d3064c5dce2e0518db642dfcc2-5a-1796424247-1796406247
-#EXTINF:-1 tvg-id="" group-title="Temporary", Kairat vs CSU Craiova - Conference League
-https://am91cm5leq.fubo18.com/disney1/mono.m3u8?token=bee64ee5e5df60f93aebcf7870957145e89b8112-65-1796934880-1796916880
+#EXTINF:-1 tvg-id="" group-title="Mexico",  Guadalajara vs. Cruz Azul - Final - Prime Video
+https://99.envivos85x.beer/amazon1/mono.m3u8?token=0ecd613f71dfc2526c6416722c6439f6ac9480a9-ec-1797228206-1797210206
+#EXTINF:-1 tvg-id="" group-title="Mexico",  Guadalajara vs. Cruz Azul - Final - Prime Video 2
+https://93.domhsd.com/amazon1/mono.m3u8?token=783d62284c248819ee23c99db4b5f9c6ffcb8391-b1-1797229949-1797211949
+#EXTINF:-1 tvg-id="" group-title="Mexico", Guadalajara vs. Cruz Azul - Final - Telemundo
+https://bgvnzw5k.fubo18.com/telemundo/mono.m3u8?token=a40614c92a60933186b2d3a181fa3ffa006586d7-28-1797228201-1797210201
 
 #EXTINF:-1 tvg-id="" group-title="Colombia", ESPN 1 
 http://181.78.8.199:8000/play/a0b1/index.m3u8
